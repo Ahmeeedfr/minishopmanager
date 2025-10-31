@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">minishoper12</string>
+    <string-array name="articles">
+        <item>Téléphone</item>
+        <item>Casque bluetooth</item>
+        <item>Montre connectée</item>
+    </string-array>
+    <string-array name="typetelephone">
+        <item>iPhone</item>
+        <item>Samsung</item>
+        <item>Huawei</item>
+    </string-array>
+
+    <string-array name="typecasque">
+        <item>JBL</item>
+        <item>Sony</item>
+        <item>Bose</item>
+    </string-array>
+
+    <string-array name="typemontre">
+        <item>Apple Watch</item>
+        <item>Fitbit</item>
+        <item>Garmin</item>
+    </string-array>
 </resources>

@@ -25,12 +25,7 @@
     <!-- Bouton Suivant -->
 
 
-        <ImageView
-            android:id="@+id/productImage"
-            android:layout_width="356dp"
-            android:layout_height="371dp"
-            android:scaleType="centerCrop"
-            android:src="@drawable/ahmed" />
+
 
         <!-- Product title -->
         <TextView
